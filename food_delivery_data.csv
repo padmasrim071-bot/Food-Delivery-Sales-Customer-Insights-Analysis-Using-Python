@@ -1,0 +1,51 @@
+﻿Order_ID,Order_Time,Location,Food_Item,Quantity,Price
+101,12:30 PM,Chennai,Pizza,2,350
+102,1:15 PM,Madurai,Burger,1,250
+103,8:00 PM,Trichy,Biryani,3,400
+104,7:30 PM,Chennai,Pizza,1,350
+105,2:00 PM,Coimbatore,Sandwich,2,200
+106,9:00 PM,Madurai,Fried Rice,1,180
+107,12:45 PM,Chennai,Biryani,2,400
+108,8:30 PM,Trichy,Pizza,1,350
+109,1:00 PM,Coimbatore,Burger,2,250
+110,7:45 PM,Madurai,Noodles,1,220
+111,12:15 PM,Salem,Dosa,2,120
+112,8:15 PM,Erode,Parotta,3,150
+113,1:30 PM,Tirunelveli,Pasta,1,280
+114,9:15 PM,Chennai,Ice Cream,2,100
+115,12:00 PM,Madurai,Pizza,2,350
+116,1:45 PM,Trichy,Biryani,2,400
+117,8:45 PM,Coimbatore,Burger,1,250
+118,7:15 PM,Salem,Fried Rice,2,180
+119,2:15 PM,Erode,Noodles,1,220
+120,9:30 PM,Tirunelveli,Dosa,3,120
+121,12:20 PM,Chennai,Parotta,2,150
+122,1:10 PM,Madurai,Pasta,1,280
+123,8:10 PM,Trichy,Ice Cream,2,100
+124,7:50 PM,Coimbatore,Pizza,2,350
+125,2:10 PM,Salem,Biryani,1,400
+126,9:10 PM,Erode,Burger,2,250
+127,12:40 PM,Tirunelveli,Sandwich,2,200
+128,1:20 PM,Chennai,Fried Rice,1,180
+129,8:20 PM,Madurai,Noodles,2,220
+130,7:40 PM,Trichy,Dosa,3,120
+131,12:35 PM,Coimbatore,Parotta,2,150
+132,1:25 PM,Salem,Pasta,1,280
+133,8:25 PM,Erode,Ice Cream,2,100
+134,7:20 PM,Tirunelveli,Pizza,2,350
+135,2:25 PM,Chennai,Biryani,3,400
+136,9:20 PM,Madurai,Burger,1,250
+137,12:50 PM,Trichy,Sandwich,2,200
+138,1:35 PM,Coimbatore,Fried Rice,2,180
+139,8:50 PM,Salem,Noodles,1,220
+140,7:55 PM,Erode,Dosa,2,120
+141,12:05 PM,Tirunelveli,Parotta,3,150
+142,1:55 PM,Chennai,Pasta,1,280
+143,8:35 PM,Madurai,Ice Cream,2,100
+144,7:35 PM,Trichy,Pizza,2,350
+145,2:35 PM,Coimbatore,Biryani,2,400
+146,9:05 PM,Salem,Burger,1,250
+147,12:55 PM,Erode,Sandwich,2,200
+148,1:05 PM,Tirunelveli,Fried Rice,1,180
+149,8:55 PM,Chennai,Noodles,2,220
+150,7:25 PM,Madurai,Dosa,3,120
